@@ -8,18 +8,22 @@ Turn a few names, a photograph or a family story into a private, interactive fam
 
 ## Install
 
-Paste this into Codex on your computer.
+Give Codex the repository URL or attach the skill ZIP, then paste this prompt.
 
-> Install the family-archive skill from https://github.com/zovour/family-archive in my personal skills directory. Check for Node.js 22 or newer, then build the fictional demo in a new local folder. Tell me where to open it and find its password.
+> Install the family-archive skill from the link or ZIP I provided in my personal skills directory. Check for Node.js 22 or newer, then build the fictional demo in a new local folder. Tell me where to open it and find its password.
 
-Or install with Git on macOS or Linux.
+For a manual install, use **Code → Download ZIP** on GitHub or use the ZIP you received. Extract it and place the folder containing `SKILL.md` at `~/.agents/skills/family-archive/`.
+
+Alternatively, copy the HTTPS clone URL from **Code** and run these commands on macOS or Linux. Paste the URL when prompted.
 
 ```sh
+printf 'HTTPS clone URL > '
+read -r repo_url
 mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/zovour/family-archive.git "$HOME/.agents/skills/family-archive"
+git clone -- "$repo_url" "$HOME/.agents/skills/family-archive"
 ```
 
-You can also [download the ZIP](https://github.com/zovour/family-archive/archive/refs/heads/main.zip). Extract it and rename the folder to `family-archive` under `~/.agents/skills/`. Check that `SKILL.md` is directly inside that folder. Open a new Codex session. Restart Codex if the skill does not appear.
+Check that `SKILL.md` is directly inside the `family-archive` folder. Open a new Codex session. Restart Codex if the skill does not appear.
 
 ## Try the demo
 
