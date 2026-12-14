@@ -1,0 +1,4 @@
+interface:
+  display_name: "Family Archive"
+  short_description: "Research family history and build a private interactive archive"
+  default_prompt: "Use $family-archive to research my family and build a private, mobile-friendly archive with an interactive tree, sourced stories, and a migration map."

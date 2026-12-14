@@ -1,0 +1,40 @@
+{
+  "title":"The Bell & Reed Archive",
+  "subtitle":"A fictional family in three generations",
+  "root":"kit",
+  "people":[
+    {"id":"kit","name":"Kit Reed","born":1989,"living":true,"bio":"Keeps the family scrapbook.","branch":"Reed","refs":["notes"]},
+    {"id":"sam","name":"Sam Reed","born":1993,"living":true,"branch":"Reed","refs":["notes"]},
+    {"id":"ivy","name":"Ivy Bell","born":1957,"living":true,"branch":"Bell","refs":["notes"]},
+    {"id":"lou","name":"Lou Reedman","born":1955,"died":2020,"branch":"Reed","refs":["notes"]},
+    {"id":"rose","name":"Rose Bell","born":1928,"died":2014,"branch":"Bell","bio":"A printer who collected leaves between the pages of her books.","refs":["notes","ledger"]},
+    {"id":"tom","name":"Thomas Bell","alias":"Tom","branch":"Bell","refs":["card"]}
+  ],
+  "sources":[
+    {"id":"notes","title":"Family interview with Kit, 2025","detail":"Fictional interview transcript, pp. 2–4. Dates recalled from a family notebook."},
+    {"id":"ledger","title":"Printer’s ledger, 1949","detail":"Fictional employment register, page 6, lines 8–11. Rose is listed as an apprentice in York."},
+    {"id":"card","title":"Postcard from Edinburgh, 1953","detail":"Fictional family collection, envelope 12. A signature reads Tom."},
+    {"id":"oak","title":"J. G. Strutt, Sylva Britannica","url":"https://publicdomainreview.org/collection/sylva-britannica/","detail":"Historical illustration used for atmosphere. No person or family event is depicted."}
+  ],
+  "ties":[
+    {"from":"ivy","to":"kit","kind":"parent","status":"reported","refs":["notes"]},
+    {"from":"lou","to":"kit","kind":"parent","status":"reported","refs":["notes"]},
+    {"from":"ivy","to":"sam","kind":"parent","status":"reported","refs":["notes"]},
+    {"from":"lou","to":"sam","kind":"parent","status":"reported","refs":["notes"]},
+    {"from":"ivy","to":"lou","kind":"partner","status":"reported","refs":["notes"]},
+    {"from":"rose","to":"ivy","kind":"parent","status":"reported","refs":["notes"]},
+    {"from":"tom","to":"ivy","kind":"parent","status":"unverified","refs":["card"],"note":"The card names no relationship."}
+  ],
+  "media":[{"id":"tree","file":"oak.webp","caption":"A period illustration from Sylva Britannica, used here as a stand-in for a scrapbook page.","refs":["oak"]}],
+  "stories":[
+    {"id":"ink","title":"The first line of the ledger","year":1949,"place":"York, England","people":["rose"],"status":"documented","refs":["ledger"],"text":"The printer ruled each page by hand. On the sixth page, between a shipment of paper and a charge for binding, Rose Bell appears for the first time. Beside her name the printer wrote one word, apprentice."},
+    {"id":"post","title":"Three letters on the back","year":1953,"place":"Edinburgh, Scotland","people":["rose","tom"],"status":"unverified","refs":["card"],"text":"A postcard addressed to Rose carries a three-letter signature. Kit always heard that Tom wrote it. The postmark places the card in Edinburgh. It tells us very little about the writer."},
+    {"id":"press","title":"A leaf between the pages","year":1968,"place":"Bristol, England","people":["rose","ivy"],"status":"reported","refs":["notes","oak"],"media":["tree"],"text":"When Ivy turned eleven, her mother gave her an old book. Between the pages lay an oak leaf, pressed flat. Ivy kept it there for fifty years, according to Kit."}
+  ],
+  "journeys":[{"id":"prints","name":"Rose and the printing trade","stops":[
+    {"year":1949,"place":"York","lat":53.96,"lon":-1.08,"people":["rose"],"kind":"Work","refs":["ledger"],"story":"ink","note":"The printer recorded Rose’s apprenticeship."},
+    {"year":1968,"place":"Bristol","lat":51.45,"lon":-2.59,"people":["rose","ivy"],"kind":"Family recollection","refs":["notes"],"story":"press","note":"Kit places the gift here. The date of the move remains open."}
+  ]}],
+  "context":[{"year":1957,"text":"Sputnik 1 entered orbit on October 4.","url":"https://www.nasa.gov/wp-content/uploads/static/history/sputnik-timeline.html"}],
+  "questions":[{"title":"Who signed the postcard?","people":["tom","ivy"],"refs":["card"],"next":"Compare handwriting with a signed letter and look for a birth record naming Ivy’s parents."}]
+}

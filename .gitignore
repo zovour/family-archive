@@ -1,0 +1,7 @@
+node_modules/
+.private/
+*.env*
+.vercel/
+releases/
+family-archive.html
+.DS_Store
